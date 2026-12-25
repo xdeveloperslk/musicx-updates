@@ -1,7 +1,7 @@
 {
-    "latestVersion":  11,
-    "versionName":  "2.0.0",
-    "apkUrl":  "https://github.com/xApps-lk/musicx-updates/releases/download/v2.0.0/MusicX_CN_Release.apk",
-    "releaseNotes":  "Smooth Anti-Repeat Radio Engine (No More Repeating Songs)\nBlocks Cover, Slowed \u0026 Karaoke Variants in Autoplay\nSinhala \u0026 Multilingual Core-Title Matching\nArtist Interleaving \u0026 Faster Track Transitions\nPersisted Recent Search History",
-    "forceUpdate":  false
+  "latestVersion": 12,
+  "versionName": "2.0.1",
+  "apkUrl": "https://github.com/xdeveloperslk/musicx-updates/releases/download/v2.0.1/MusicX_CN_Release.apk",
+  "releaseNotes": "Fixed Autoplay / UP NEXT bar clipping behind the Android gesture navigation bar\nImproved bottom sheet safe-area inset handling on full-screen gesture devices",
+  "forceUpdate": false
 }
