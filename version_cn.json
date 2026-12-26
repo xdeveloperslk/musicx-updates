@@ -1,7 +1,7 @@
 {
-  "latestVersion": 12,
-  "versionName": "2.0.1",
-  "apkUrl": "https://github.com/xdeveloperslk/musicx-updates/releases/download/v2.0.1/MusicX_CN_Release.apk",
-  "releaseNotes": "Fixed Autoplay / UP NEXT bar clipping behind the Android gesture navigation bar\nImproved bottom sheet safe-area inset handling on full-screen gesture devices",
+  "latestVersion": 13,
+  "versionName": "2.0.2",
+  "apkUrl": "https://github.com/xdeveloperslk/musicx-updates/releases/download/v2.0.2/MusicX_CN_Release.apk",
+  "releaseNotes": "Fixed screen-off playback stopping after ~2 songs\nAdded native gapless ExoPlayer next-track pre-queuing\nAdded transition WakeLock & WifiLock durability + auto-retry/skip recovery\nSmart YouTube stream expire validation (up to 90 min) & throttled background refreshes",
   "forceUpdate": false
 }
