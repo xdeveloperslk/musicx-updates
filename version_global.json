@@ -1,7 +1,7 @@
 {
-  "latestVersion": 14,
-  "versionName": "2.0.3",
-  "apkUrl": "https://github.com/xdeveloperslk/musicx-updates/releases/download/v2.0.3/MusicX_Global_Release.apk",
-  "releaseNotes": "Full User Playlist Detail View (Play All, Shuffle & Remove Tracks)\nFixed Save Super Mix as Playlist & Backup Restore Playlist Deduplication\nRemoved 4:3 Black Bars Across Full Player, MiniPlayer, Lock Screen & Share Cards\nFixed 3-Dot Favorite Status, Equalizer Hardware Limits & Lyrics Gesture-Bar Padding\nShared ImageLoader Memory Optimization & GPU Idle Battery Saving",
+  "latestVersion": 15,
+  "versionName": "2.0.4",
+  "apkUrl": "https://github.com/xdeveloperslk/musicx-updates/releases/download/v2.0.4/MusicX_Global_Release.apk",
+  "releaseNotes": "Bug Fixed",
   "forceUpdate": false
 }
